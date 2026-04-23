@@ -1,0 +1,31 @@
+At OS/2 Warp 4-J installtion using IMES CD-ROM Drive, include in the first two lines of CONFIG.SYS file in Diskette 1 (right after Installtion Diskette):
+  basedev=imesp300.add
+  set copyfromfloppy=1
+and add the IMESP300.ADD file in Diskette 1.
+
+
+OS/2 Boot Manager in my TP 530Cs--- 11/22/96
+  C: 320M for OS/2 (HPFS)
+  C: 320M for Windows 95
+  D:  46M for Common (FAT)
+
+Subdirectories --- 11/24/96
+C:
+cmu
+east
+gakken_wm
+  1996, clipart, laseine, soshima
+kotoba
+logos
+  ainet, ayako, bu-logos, cmu-gsia, gin, indio, is /s, mlweb, multi, sanshusha, shinshu, teamsos2, tomoko, yamagata
+ora
+  electro, eng, fre, ger, html, part1, part2, part3, por, pre, quest, spa
+os2con
+utdos
+utos2
+uu
+  codes, doall
+vector
+
+    End of Text  Created: Nov. 25, 1996  Last update: May 23
+
